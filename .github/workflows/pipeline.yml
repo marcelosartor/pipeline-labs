@@ -36,7 +36,7 @@ jobs:
             - name: Variáveis e Contexto
               run: |
                 echo " == VARIÁVEIS E CONTEXTO == "
-                echo " Variaveis env: ${ env.NODE_VERSION }"
+                echo " Variaveis env: ${{ env.NODE_VERSION }}"
                 echo " 1. env: Definição de variáveis de ambiente "
                 echo " 2. contextos: Acesso a informações do workflow, job, runner, etc. "
                 echo ""
