@@ -1,0 +1,28 @@
+name: teste v2
+on:
+    workflow_dispatch:
+jobs:
+    hello-job:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout Código
+              uses: actions/checkout@v4
+
+            - name: Executar Hello World
+              run: echo " Hello Github Actions"
+
+            - name: Mostrar informações do Sistema
+              run: |
+                  echo "Sistema Operacional: ${{ runner.os }} "
+                  echo "Diretório Atual: $(pwd)"
+                  echo "Data Atual: $(date)"
+                  echo "Usuário: $(whoami)"
+            - name: Listar arquivos do repositório
+              run: ls -la
+
+            - name: Comandos múltiplos
+              run: |
+                  echo "Este é o Lab 01 do curso de Github Actions"
+                  echo "Workflow executado com sucesso"
+                  echo "Pronto para os proximos desafios!"
