@@ -1,8 +1,8 @@
 name: Aula 17 — Contextos e Expressões
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
+  #push:
+  #  branches: [main]
 
 jobs:
   info:
