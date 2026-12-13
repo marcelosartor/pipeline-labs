@@ -2,13 +2,15 @@ name: "Lab-03 -> Push Trigger Workflow"
 
 ### Executa apenas em push
 on:
-    push:
-        branches:
-            - main
-            - develop
-        paths:
-            - "src/**" # CRIAR ESSES ARQUIVOS PARA FUNCIONAR
-            - "README.md" # CRIAR ESSES ARQUIVOS PARA FUNCIONAR
+    #push:
+    #    branches:
+    #        - main
+    #        - develop
+    #    paths:
+    #        - "src/**" # CRIAR ESSES ARQUIVOS PARA FUNCIONAR
+    #        - "README.md" # CRIAR ESSES ARQUIVOS PARA FUNCIONAR
+    # Permite execução manual para testes
+    workflow_dispatch:
 
 jobs:
     push-job:
