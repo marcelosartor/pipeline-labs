@@ -1,4 +1,4 @@
-name: Jobs Paralelo vs Sequencial
+name: Lab-00 -> Jobs Paralelo vs Sequencial
 #on: [push]
 on:
     workflow_dispatch:
