@@ -1,9 +1,9 @@
 name: "Lab-08 -> Demonstração de Variáveis de Ambiente"
 
 on:
-    push:
-        branches:
-            - main
+    #    push:
+    #        branches:
+    #            - main
     workflow_dispatch:
 
 # Variáveis de ambiente no nível do WORKFLOW
