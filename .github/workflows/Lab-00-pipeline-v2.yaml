@@ -1,4 +1,4 @@
-name: Lab-00 -> teste v2
+name: "Lab-00 -> teste v2"
 on:
   workflow_dispatch:
 jobs:
